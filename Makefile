@@ -9,7 +9,7 @@ OBJS = ${SRCS:.cpp=.o}
 
 CXX = c++ -std=c++11
 
-WFLAGS = -Wall -Werror -Wextra
+WFLAGS = -Wall -Werror -Wextra -g3
 
 CXXFLAGS = ${WFLAGS} -MMD -MP
 
