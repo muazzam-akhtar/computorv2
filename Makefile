@@ -1,3 +1,15 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    Makefile                                           :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: makhtar <makhtar@student.42abudhabi.ae>    +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2026/12/08 14:06:15 by makhtar           #+#    #+#              #
+#    Updated: 2026/12/08 14:06:18 by makhtar          ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
 NAME = computorv2
 
 SRCS = srcs/main.cpp srcs/Rational.cpp srcs/Complex.cpp srcs/Computor.cpp \
